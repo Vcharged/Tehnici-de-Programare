@@ -1,0 +1,21 @@
+=== RAPORT RECON PASIV: example.com ===
+
+[WHOIS]
+  registrar: RESERVED-Internet Assigned Numbers Authority
+  creat: 1995-08-14 04:00:00
+  servere_nume: ['A.IANA-SERVERS.NET', 'B.IANA-SERVERS.NET']
+
+[DNS]
+  A 93.184.215.14
+  MX 0 .
+  NS a.iana-servers.net.
+  NS b.iana-servers.net.
+  TXT "v=spf1 -all"
+
+[SUBDOMENII] (6 gasite)
+  *.example.com
+  dev.example.com
+  example.com
+  m.example.com
+  products.example.com
+  www.example.com
