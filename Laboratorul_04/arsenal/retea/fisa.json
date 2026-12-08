@@ -1,0 +1,11 @@
+{
+  "gazda": "scanme.nmap.org",
+  "porturi": [
+    22,
+    80
+  ],
+  "servicii": {
+    "22": "ssh",
+    "80": "http"
+  }
+}

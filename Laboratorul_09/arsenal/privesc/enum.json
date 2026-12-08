@@ -1,0 +1,37 @@
+{
+  "suid": [
+    {
+      "cale": "/bin/cp",
+      "nume": "cp",
+      "risc": "mare"
+    },
+    {
+      "cale": "/usr/bin/find",
+      "nume": "find",
+      "risc": "mare"
+    },
+    {
+      "cale": "/usr/bin/nmap",
+      "nume": "nmap",
+      "risc": "mare"
+    },
+    {
+      "cale": "/usr/bin/vim.basic",
+      "nume": "vim.basic",
+      "risc": "mare"
+    }
+  ],
+  "sudo": [
+    {
+      "user": "www-data",
+      "drept": "(ALL) NOPASSWD: /usr/bin/python3",
+      "risc": "mare"
+    },
+    {
+      "user": "ana",
+      "drept": "(root) NOPASSWD: /bin/less",
+      "risc": "mare"
+    }
+  ],
+  "cron": []
+}
